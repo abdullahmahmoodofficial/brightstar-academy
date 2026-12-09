@@ -1,0 +1,135 @@
+<!doctype html>
+<!--
+  BrightStar Academy & Coaching Center — Website #17 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Class Timetable — BrightStar Academy &amp; Coaching Center | #17</title>
+<meta name="description" content="Class timetable at BrightStar Academy, Lahore — morning, afternoon and evening batches, Monday to Saturday, for Matric, FSc, entry test, IELTS and computer courses." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="notice-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Admissions Open 2026</b> — New Matric &amp; FSc batches start every Monday. Limited seats per class.</span>
+    <span>Call: <a href="tel:+923007654321">0300 765 4321</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="BrightStar Academy and Coaching Center home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64l1.5-6.45-5-4.36 6.6-.57L12 2z"/></svg>
+      </span>
+      <span><b>BrightStar Academy</b><small>COACHING CENTER · LAHORE</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="courses.html" data-page="courses">Courses</a>
+      <a href="timetable.html" data-page="timetable" class="active">Timetable</a>
+      <a href="admissions.html" data-page="admissions">Admissions</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #17</span>
+    <a class="btn btn-primary" href="admissions.html">Apply Now</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Class Timetable</span><h1>Morning, afternoon &amp; evening batches — pick what fits your day</h1><p class="lead">Classes run Monday to Saturday. Every batch gets the same teachers, the same notes and the same weekly tests — only the timing changes.</p></div></div>
+<section class="block" style="padding-top:34px">
+  <div class="wrap">
+    <div class="vax-banner">
+      <img src="assets/img/img-05.jpg" alt="Teacher at a whiteboard teaching a class of attentive students" />
+      <div class="overlay"><div><h3>Three batches a day, six days a week</h3><p>School in the morning? Join the evening batch. Free after Fajr? The morning batch is yours.</p></div></div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Batch timetable">
+      <button id="tabMorning" class="active" role="tab" aria-selected="true">☀️ Morning · 8–11 AM</button>
+      <button id="tabAfternoon" role="tab" aria-selected="false">🌤️ Afternoon · 3–6 PM</button>
+      <button id="tabEvening" role="tab" aria-selected="false">🌙 Evening · 6–8 PM</button>
+    </div>
+
+    <div id="ttMorning">
+      <table class="tt-table">
+        <thead><tr><th>Day</th><th>8:00 – 9:00 AM</th><th>9:00 – 10:00 AM</th><th>10:00 – 11:00 AM</th></tr></thead>
+        <tbody>
+          <tr><td>Monday</td><td>Matric Science — Physics</td><td>FSc Pre-Medical — Biology</td><td>English &amp; IELTS — Reading</td></tr>
+          <tr><td>Tuesday</td><td>Matric Science — Chemistry</td><td>FSc Pre-Engineering — Maths</td><td>Computer &amp; IT Skills — Lab</td></tr>
+          <tr><td>Wednesday</td><td>Matric Science — Biology</td><td>FSc Pre-Medical — Chemistry</td><td>English &amp; IELTS — Writing</td></tr>
+          <tr><td>Thursday</td><td>Matric Science — Maths</td><td>FSc Pre-Engineering — Physics</td><td>ICS — Programming Lab</td></tr>
+          <tr><td>Friday</td><td>Matric Science — Physics</td><td>FSc Pre-Medical — Physics</td><td>English &amp; IELTS — Speaking</td></tr>
+          <tr><td>Saturday</td><td colspan="3" style="text-align:center">📝 Weekly Test Day — all classes, 8:00 – 11:00 AM (results same day)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div id="ttAfternoon" hidden>
+      <table class="tt-table">
+        <thead><tr><th>Day</th><th>3:00 – 4:00 PM</th><th>4:00 – 5:00 PM</th><th>5:00 – 6:00 PM</th></tr></thead>
+        <tbody>
+          <tr><td>Monday</td><td>FSc Pre-Medical — Biology</td><td>Matric Science — Physics</td><td>MDCAT &amp; ECAT — MCQ Drill</td></tr>
+          <tr><td>Tuesday</td><td>FSc Pre-Engineering — Maths</td><td>Matric Science — Chemistry</td><td>ICS — Computer Science</td></tr>
+          <tr><td>Wednesday</td><td>FSc Pre-Medical — Chemistry</td><td>Matric Science — Biology</td><td>MDCAT &amp; ECAT — MCQ Drill</td></tr>
+          <tr><td>Thursday</td><td>FSc Pre-Engineering — Physics</td><td>Matric Science — Maths</td><td>English &amp; IELTS — Listening</td></tr>
+          <tr><td>Friday</td><td>FSc Pre-Medical — Physics</td><td>Matric Science — Physics</td><td>Computer &amp; IT Skills — Lab</td></tr>
+          <tr><td>Saturday</td><td colspan="3" style="text-align:center">📝 Weekly Test Day — all classes, 3:00 – 6:00 PM (results same day)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div id="ttEvening" hidden>
+      <table class="tt-table">
+        <thead><tr><th>Day</th><th>6:00 – 7:00 PM</th><th>7:00 – 8:00 PM</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Monday</td><td>MDCAT &amp; ECAT — Full Mock</td><td>English &amp; IELTS — Speaking</td><td>Most popular batch — book early</td></tr>
+          <tr><td>Tuesday</td><td>FSc Pre-Medical — Biology</td><td>Matric Science — Chemistry</td><td>Doubt-clearing after class</td></tr>
+          <tr><td>Wednesday</td><td>MDCAT &amp; ECAT — Full Mock</td><td>FSc Pre-Engineering — Maths</td><td>Most popular batch — book early</td></tr>
+          <tr><td>Thursday</td><td>ICS — Programming Lab</td><td>Matric Science — Maths</td><td>Doubt-clearing after class</td></tr>
+          <tr><td>Friday</td><td>English &amp; IELTS — Mock Test</td><td>FSc Pre-Medical — Chemistry</td><td>Friday class ends 8:00 PM</td></tr>
+          <tr><td>Saturday</td><td colspan="3" style="text-align:center">📝 Weekly Test Day — all classes, 6:00 – 8:00 PM (results same day)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="vax-note" style="margin-top:20px">📌 <b>Good to know:</b> Sunday is closed. On Fridays the academy closes 1:00 – 3:00 PM for Jummah prayer. Weekly tests are held every Saturday in your own batch time — results are shared the same day, and monthly reports go to parents.</div>
+    <p style="text-align:center;margin:26px 0 0"><a class="btn btn-primary" href="admissions.html">Book Your Batch →</a></p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>BrightStar Academy &amp; Coaching Center</h4>
+        <p>Matric, FSc, entry test prep, English &amp; IELTS and computer courses in Lahore. Learn smart. Score high.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Admissions:</b><br /><a href="tel:+923007654321" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 765 4321</a></p>
+      </div>
+      <div><h4>Courses</h4>
+        <a href="courses.html">Matric Science</a><a href="courses.html">FSc Pre-Medical</a><a href="courses.html">FSc Pre-Engineering</a><a href="courses.html">MDCAT &amp; ECAT Prep</a><a href="courses.html">English &amp; IELTS</a>
+      </div>
+      <div><h4>Academy</h4>
+        <a href="about.html">Meet Our Teachers</a><a href="timetable.html">Class Timetable</a><a href="admissions.html">Apply for Admission</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923007654321">0300 765 4321</a><a href="mailto:admissions@brightstaracademy.pk">admissions@brightstaracademy.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 BrightStar Academy &amp; Coaching Center. All rights reserved.</span>
+      <span>Website #17 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>

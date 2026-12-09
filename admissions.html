@@ -1,0 +1,161 @@
+<!doctype html>
+<!--
+  BrightStar Academy & Coaching Center — Website #17 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Apply for Admission — BrightStar Academy &amp; Coaching Center | #17</title>
+<meta name="description" content="Apply for admission at BrightStar Academy, Lahore in under a minute — pick your level, course and batch, see the fee live, get an admission reference and WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="notice-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Admissions Open 2026</b> — New Matric &amp; FSc batches start every Monday. Limited seats per class.</span>
+    <span>Call: <a href="tel:+923007654321">0300 765 4321</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="BrightStar Academy and Coaching Center home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64l1.5-6.45-5-4.36 6.6-.57L12 2z"/></svg>
+      </span>
+      <span><b>BrightStar Academy</b><small>COACHING CENTER · LAHORE</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="courses.html" data-page="courses">Courses</a>
+      <a href="timetable.html" data-page="timetable">Timetable</a>
+      <a href="admissions.html" data-page="admissions" class="active">Admissions</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #17</span>
+    <a class="btn btn-primary" href="admissions.html">Apply Now</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Admissions Open 2026</span><h1>Apply for admission in under a minute</h1><p class="lead">Pick your level, course and batch — you will see the fee instantly, get an admission reference, and we confirm every application with a call or SMS. Free trial class before you join.</p></div></div>
+<!-- ADMISSIONS -->
+<section class="block alt" id="apply">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="chip">Admission Form</span>
+      <h2>Apply for admission in under a minute</h2>
+      <p>Pick your level, course and batch — you'll see the fee instantly. We confirm every application with a call or SMS.</p>
+    </div>
+    <div class="steps" aria-label="How admission works">
+      <div class="step"><b>1</b><span><strong>Pick level &amp; course</strong><small>Matric, FSc, entry test or language — with a clear monthly fee in rupees.</small></span></div>
+      <div class="step"><b>2</b><span><strong>Choose batch &amp; start date</strong><small>Morning, afternoon or evening — see the fee update live as you pick.</small></span></div>
+      <div class="step"><b>3</b><span><strong>Confirm &amp; get your reference</strong><small>We call or SMS to confirm — or tap WhatsApp to send it instantly.</small></span></div>
+    </div>
+    <div class="book-grid">
+      <form class="panel" id="admForm" novalidate>
+        <h3>Admission details</h3>
+        <p class="sub">Fields marked * are required. One-time admission fee Rs. 1,000 applies to all courses. Questions? Call <a href="tel:+923007654321"><b>0300 765 4321</b></a>.</p>
+        <div class="f-grid">
+          <div class="full">
+            <label class="fl">Level *</label>
+            <div class="pet-pick" id="levelPick">
+              <button type="button" class="active" data-level="school">📐 School (Matric)</button>
+              <button type="button" data-level="college">🎓 College (FSc / ICS)</button>
+              <button type="button" data-level="entry">🎯 Entry Test</button>
+              <button type="button" data-level="language">🗣️ Language &amp; Skills</button>
+            </div>
+          </div>
+          <div><label class="fl" for="studentName">Student's name *</label><input id="studentName" required placeholder="e.g. Ali Hassan" /></div>
+          <div><label class="fl" for="parentName">Parent / guardian name *</label><input id="parentName" required placeholder="e.g. Muhammad Hassan" /></div>
+          <div><label class="fl" for="phone">Mobile number *</label><input id="phone" required inputmode="tel" placeholder="03XX XXXXXXX" /></div>
+          <div><label class="fl" for="course">Course *</label>
+            <select id="course">
+              <option value="4500" data-level="school" data-label="Matric Science (Class 9–10)">Matric Science (Class 9–10) — Rs. 4,500/month</option>
+              <option value="6000" data-level="college" data-label="FSc Pre-Medical (Class 11–12)">FSc Pre-Medical (Class 11–12) — Rs. 6,000/month</option>
+              <option value="6000" data-level="college" data-label="FSc Pre-Engineering (Class 11–12)">FSc Pre-Engineering (Class 11–12) — Rs. 6,000/month</option>
+              <option value="5500" data-level="college" data-label="ICS Computer Science (Class 11–12)">ICS Computer Science (Class 11–12) — Rs. 5,500/month</option>
+              <option value="8000" data-level="entry" data-label="MDCAT &amp; ECAT Entry Test Prep">MDCAT &amp; ECAT Entry Test Prep — Rs. 8,000/month</option>
+              <option value="5000" data-level="language" data-label="English Language &amp; IELTS">English Language &amp; IELTS — Rs. 5,000/month</option>
+              <option value="3500" data-level="language" data-label="Computer &amp; IT Skills">Computer &amp; IT Skills — Rs. 3,500/month</option>
+            </select>
+          </div>
+          <div><label class="fl" for="batch">Preferred batch</label>
+            <select id="batch">
+              <option>Morning · 8:00 – 11:00 AM</option><option>Afternoon · 3:00 – 6:00 PM</option><option selected>Evening · 6:00 – 8:00 PM</option>
+            </select>
+          </div>
+          <div><label class="fl" for="startDate">Preferred start date *</label><input type="date" id="startDate" required /></div>
+          <div><label class="fl" for="plan">Payment plan</label>
+            <select id="plan">
+              <option value="monthly" selected>Monthly — pay month by month</option>
+              <option value="term">3-Month Term — 5% off monthly fee</option>
+            </select>
+          </div>
+          <div style="display:flex;align-items:flex-end;padding-bottom:4px">
+            <label style="font:700 14.5px 'Manrope';display:flex;gap:9px;align-items:center;cursor:pointer"><input type="checkbox" id="sibling" style="width:19px;height:19px;accent-color:#0c6b5e" /> Sibling already studies here? 10% off monthly fee</label>
+          </div>
+          <div class="full"><label class="fl" for="notes">Anything we should know? (previous school, subjects, target grade)</label><textarea id="notes" rows="3" placeholder="e.g. Class 9, Science group, aiming for A+ in board exams…"></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Confirm Admission Request →</button>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:14px"><a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener">Send application on WhatsApp →</a></p>
+      </form>
+
+      <aside class="summary" aria-label="Admission summary">
+        <h3>Your admission summary</h3>
+        <div class="sum-row"><span>Student</span><b id="sumStudent">—</b></div>
+        <div class="sum-row"><span>Course</span><b id="sumCourse">Matric Science (Class 9–10)</b></div>
+        <div class="sum-row"><span>Batch</span><b id="sumBatch">Evening · 6:00 – 8:00 PM</b></div>
+        <div class="sum-row"><span>Start date</span><b id="sumDate">Select a date</b></div>
+        <div class="sum-row"><span>Monthly fee</span><b id="sumFee">Rs. 4,500</b></div>
+        <div class="sum-row"><span>Discount</span><b id="sumDiscount">—</b></div>
+        <div class="sum-row"><span>Admission fee (one-time)</span><b>Rs. 1,000</b></div>
+        <div class="sum-total"><span>First payment</span><span id="sumTotal">Rs. 5,500</span></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">First payment = admission fee + first month (or 3 months on the term plan, at 5% off). Monthly fee after that is the course fee, less any sibling discount. Free trial class included before you join.</p>
+        <hr style="border:0;border-top:1px dashed color-mix(in srgb, var(--teal) 30%, transparent);margin:18px 0" />
+        <h3 style="font-size:16px">Need help applying?</h3>
+        <p style="font-size:14.5px;margin:6px 0 12px">Call or WhatsApp the academy and we'll apply for you.</p>
+        <a class="btn btn-ghost" href="tel:+923007654321" style="width:100%;justify-content:center">☎ 0300 765 4321</a>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>BrightStar Academy &amp; Coaching Center</h4>
+        <p>Matric, FSc, entry test prep, English &amp; IELTS and computer courses in Lahore. Learn smart. Score high.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Admissions:</b><br /><a href="tel:+923007654321" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 765 4321</a></p>
+      </div>
+      <div><h4>Courses</h4>
+        <a href="courses.html">Matric Science</a><a href="courses.html">FSc Pre-Medical</a><a href="courses.html">FSc Pre-Engineering</a><a href="courses.html">MDCAT &amp; ECAT Prep</a><a href="courses.html">English &amp; IELTS</a>
+      </div>
+      <div><h4>Academy</h4>
+        <a href="about.html">Meet Our Teachers</a><a href="timetable.html">Class Timetable</a><a href="admissions.html">Apply for Admission</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923007654321">0300 765 4321</a><a href="mailto:admissions@brightstaracademy.pk">admissions@brightstaracademy.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 BrightStar Academy &amp; Coaching Center. All rights reserved.</span>
+      <span>Website #17 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
